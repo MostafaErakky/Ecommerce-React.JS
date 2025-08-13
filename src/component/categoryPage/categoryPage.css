@@ -1,0 +1,10 @@
+.products {
+    display: flex;
+    align-items: center;
+    justify-content:center;
+    gap:10px;
+   width: 90%;
+   height: auto;
+   flex-wrap: wrap;
+    margin: auto;
+}
